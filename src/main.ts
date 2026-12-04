@@ -197,6 +197,8 @@ addEventListener('keydown', (e) => e.key === 'Escape' && close());
 
 // ---------- Picking on the canvas ----------
 const raycaster = new THREE.Raycaster();
+// The default Line threshold is 1 world unit (about the whole desk), so the globe's grid lines caught every click.
+raycaster.params.Line = { threshold: 0.002 };
 const ndc = new THREE.Vector2();
 const groups = spots.map((s) => s.group);
 function spotAt(e: PointerEvent): SpotId | null {
