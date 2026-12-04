@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Sebastian Rincón's portfolio as a 3D desk: games, apps and websites, built with three.js." />
+    <title>Sebastian Rincón · 3D desk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <header class="topbar">
+      <a class="brand" href="./">Sebastian<span>.</span></a>
+      <div class="actions">
+        <button id="lang" class="pill"></button>
+        <a id="classic" class="pill"><span id="classic-label"></span> ↗</a>
+      </div>
+    </header>
+
+    <nav id="labels" class="labels"></nav>
+    <p id="hint" class="hint"></p>
+
+    <aside id="panel" class="panel" hidden>
+      <button id="close" class="close"></button>
+      <div id="panel-body"></div>
+    </aside>
+
+    <div id="loader" class="loader" role="status"><span class="spinner"></span><span id="loader-text"></span></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
